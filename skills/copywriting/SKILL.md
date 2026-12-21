@@ -2,7 +2,7 @@
 name: copywriting
 description: "When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. Diagnoses the input first (blank brief, real voice, or point edit) and changes only what it calls for. Claims must be supportable; a declined claim names the evidence that would unlock it. No AI tells like 'it's not X, it's Y' or 'no X, no Y, no Z'. For editing, see copy-editing. For emails, see emails. For the offer, see offers."
 metadata:
-  version: 2.4.1
+  version: 2.5.0
 ---
 
 # Copywriting
@@ -220,6 +220,8 @@ Puns and wit make copy memorable when they fit the brand and don't cost clarity.
 **Structure the hero as a transformation**: current discomfort → better vision → path to action (the Human Action Model), then run every headline through the "Now you can" test. See [references/copy-frameworks.md](references/copy-frameworks.md#clarity--message-market-fit)
 
 **For natural transition phrases**: See [references/natural-transitions.md](references/natural-transitions.md)
+
+**For French copy** (tu/vous, typography, French AI tells, local-business claims): See [references/french.md](references/french.md)
 
 **Subheadline**
 - Expands on headline

@@ -19,7 +19,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | content-strategy | 2.1.9 | 2026-12-11 |
 | conversion-tracking | 1.1.0 | 2026-12-11 |
 | copy-editing | 2.2.5 | 2026-12-14 |
-| copywriting | 2.4.1 | 2026-12-09 |
+| copywriting | 2.5.0 | 2026-12-21 |
 | cro | 2.2.1 | 2026-12-11 |
 | customer-research | 2.0.9 | 2026-11-23 |
 | directory-submissions | 2.2.3 | 2026-12-14 |
@@ -59,6 +59,10 @@ Current versions of all skills. Agents can compare against local versions to che
 | video | 2.4.9 | 2026-12-11 |
 
 ## Recent Changes
+
+### 2.14.65 (2026-12-21)
+
+- **copywriting** (2.4.1 → 2.5.0): add a French reference (`references/french.md`) for tu/vous, French typography (no-break spaces, guillemets, prices), French AI tells, claims to flag for French local businesses, and local-page SEO fit.
 
 ### 2.14.64 (2026-12-17)
 
